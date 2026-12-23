@@ -10,7 +10,7 @@
 
 ### 🎯 Core Features
 - 📸 **Webcam Capture** - Auto-detect and capture face images
-- 📤 **Batch Upload** - Train with existing image collections
+- 📤 **Batch Upload** - Train with existing image collections 
 - 🧪 **Real-time Testing** - Test with webcam or upload
 - 📊 **Database Viewer** - Monitor trained faces
 
